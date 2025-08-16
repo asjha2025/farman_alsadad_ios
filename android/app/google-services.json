@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "147970124429",
+    "project_id": "farzan2030-bdffd",
+    "storage_bucket": "farzan2030-bdffd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:147970124429:android:fd780b480bbcd35ee610c4",
+        "android_client_info": {
+          "package_name": "com.example.farzan2030"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJmfTewng_m9E3aRy3qZe71w67iKT8JRw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:147970124429:android:afbdefb4f17d80a4e610c4",
+        "android_client_info": {
+          "package_name": "com.example.farzan2030_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJmfTewng_m9E3aRy3qZe71w67iKT8JRw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:147970124429:android:27ab15d437e9aa94e610c4",
+        "android_client_info": {
+          "package_name": "com.example.farzan_alsadad"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJmfTewng_m9E3aRy3qZe71w67iKT8JRw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
